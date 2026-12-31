@@ -6,11 +6,6 @@ They see a lime glass wall. The wall is visual only, so your builds are never ch
 Works alongside CMI, CombatLogX, PvPManager, DeluxeCombat. Zones are stored separately from WorldGuard.
 For Paper 1.20.4+ (Java 17+). Folia is not supported.
 
-## Get the jar
-**GitHub:** upload this folder to a new repository (include the hidden `.github` folder), open **Actions**,
-open the finished run and download **CombatZones** (a zip holding the jar).
-**Or locally:** `mvn package`, then take `target/CombatZones-1.0.0.jar`.
-
 Put the jar in `plugins/` and restart.
 
 ## Set up spawn
