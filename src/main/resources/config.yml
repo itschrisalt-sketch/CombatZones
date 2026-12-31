@@ -1,0 +1,7 @@
+message: "&cYou can't enter a safe zone while in combat!"
+wall:
+  material: LIME_STAINED_GLASS
+  radius: 8
+# auto = used only when CombatLogX, PvPManager and DeluxeCombat are all absent. true / false to force.
+built-in-tagger: auto
+built-in-seconds: 15
